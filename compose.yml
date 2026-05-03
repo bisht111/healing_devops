@@ -1,0 +1,10 @@
+services:
+  app:
+    build: ./app
+    ports:
+      - "8001:8000"
+
+  monitor:
+    build: .
+    depends_on:
+      - app
